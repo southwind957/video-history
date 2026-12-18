@@ -1,0 +1,280 @@
+{
+  "title": "纳兰性德：人生若只如初见",
+  "hero": "纳兰性德",
+  "lifespan": 31,
+  "tts_voice": "zh-CN-YunjianNeural",
+  "tts_rate": "-5%",
+  "tts_pitch": "-2Hz",
+  "cover": {
+    "badge": "公元 1655 — 1685",
+    "eyebrow": "清代满洲正黄旗 · 御前一等侍卫",
+    "tagline": "人生若只如初见",
+    "subline": "家家争唱《饮水词》   |   《清史稿·文苑传》",
+    "seal": "饮水",
+    "character": {
+      "role": "ethnic_noble",
+      "robe_color": "#1E2E42",
+      "robe_dark": "#131F2E",
+      "collar_style": "side_fasten",
+      "collar_color": "#D4A143",
+      "trim_color": "#D9A441",
+      "pattern_color": "#D4A143",
+      "sash_color": "#8E221E",
+      "cape_color": "#5E1D1B",
+      "cape_dark": "#3B100F",
+      "headgear": "official_winter",
+      "fur_trim": true,
+      "fur_color": "#EAE2D3",
+      "ornaments": "coral_beads",
+      "beard": false,
+      "expression": "solemn"
+    }
+  },
+  "scenes": [
+    {
+      "type": "dialogue_edict",
+      "year": "公元 1676",
+      "location": "紫禁城",
+      "age": 22,
+      "header": "康熙十五年 · 御前侍卫",
+      "scroll_lines": ["二甲进士", "一等侍卫"],
+      "left_character": {
+        "role": "ethnic_noble",
+        "robe_color": "#BA8A26",
+        "robe_dark": "#876015",
+        "collar_style": "side_fasten",
+        "collar_color": "#F0CC66",
+        "trim_color": "#F0CC66",
+        "pattern_color": "#F0CC66",
+        "sash_color": "#8E221E",
+        "cape_color": "#7E1F1B",
+        "cape_dark": "#521210",
+        "headgear": "official_winter",
+        "fur_trim": true,
+        "fur_color": "#EAE2D3",
+        "ornaments": "coral_beads",
+        "beard": true,
+        "beard_style": "short",
+        "expression": "calm"
+      },
+      "right_character": {
+        "role": "ethnic_noble",
+        "robe_color": "#1E2E42",
+        "robe_dark": "#131F2E",
+        "collar_style": "side_fasten",
+        "collar_color": "#D4A143",
+        "trim_color": "#D9A441",
+        "pattern_color": "#D4A143",
+        "sash_color": "#8E221E",
+        "cape_color": "#5E1D1B",
+        "cape_dark": "#3B100F",
+        "headgear": "official_winter",
+        "fur_trim": true,
+        "fur_color": "#EAE2D3",
+        "ornaments": "coral_beads",
+        "beard": false,
+        "expression": "solemn"
+      },
+      "lines": [
+        {
+          "text": "公元1676年，二十二岁的你高中二甲进士，受康熙亲点入值御前",
+          "spoken": "公元一六七六年，二十二岁的你高中二甲进士，受康熙亲点入值御前"
+        },
+        "生在权相明珠府上，身属满洲正黄旗，官至{gold:御前一等侍卫}",
+        "外人眼里的滔天富贵，在你心中却如同一座无形牢笼"
+      ],
+      "citation": "《清史稿·文苑传》",
+      "pause_after": 0.78
+    },
+    {
+      "type": "candle_portrait",
+      "year": "公元 1674",
+      "location": "北京",
+      "age": 20,
+      "header": "明珠公子 · 独爱填词",
+      "subheader": "两年前",
+      "character": {
+        "role": "ethnic_scholar",
+        "robe_color": "#CFD8DC",
+        "robe_dark": "#A0B0B8",
+        "collar_style": "side_fasten",
+        "collar_color": "#26384B",
+        "trim_color": "#C4A662",
+        "pattern_color": "#384E64",
+        "sash_color": "#2E4152",
+        "headgear": "fur_hat",
+        "fur_trim": false,
+        "ornaments": "none",
+        "beard": false,
+        "expression": "calm"
+      },
+      "lines": [
+        "两年前，你还是京城碌水亭畔最清雅的满洲少年",
+        "那年迎娶结发妻子卢氏，二人赌书泼茶，琴瑟和鸣",
+        "可命运给你的温柔，{red:只有短短三年}"
+      ],
+      "citation": "《饮水词》",
+      "pause_after": 0.75
+    },
+    {
+      "type": "scroll_edict",
+      "year": "公元 1677",
+      "location": "碌水亭",
+      "age": 23,
+      "header": "康熙十六年 · 悼亡卢氏",
+      "scroll_lines": ["独自凉"],
+      "seal": "饮水",
+      "character": {
+        "role": "ethnic_scholar",
+        "robe_color": "#CFD8DC",
+        "robe_dark": "#A0B0B8",
+        "collar_style": "side_fasten",
+        "collar_color": "#26384B",
+        "trim_color": "#C4A662",
+        "pattern_color": "#384E64",
+        "sash_color": "#2E4152",
+        "headgear": "fur_hat",
+        "fur_trim": false,
+        "ornaments": "none",
+        "beard": false,
+        "expression": "solemn"
+      },
+      "lines": [
+        {
+          "text": "公元1677年五月三十日，爱妻卢氏病逝，你痛彻心扉",
+          "spoken": "公元一六七七年五月三十日，爱妻卢氏病逝，你痛彻心扉"
+        },
+        "被酒莫惊春睡重，赌书消得泼茶香，当时只道是寻常",
+        "一句{gold:谁念西风独自凉}，写尽了人间最深的相思"
+      ],
+      "citation": "《浣溪沙·谁念西风独自凉》",
+      "pause_after": 0.78
+    },
+    {
+      "type": "battle_map",
+      "year": "公元 1682",
+      "location": "榆关塞外",
+      "age": 28,
+      "header": "随驾东巡 · 出使梭龙",
+      "mountains": [
+        [620, 520, 140],
+        [960, 490, 155],
+        [1280, 450, 140],
+        [1320, 600, 125]
+      ],
+      "waypoints": [
+        {"name": "京师", "x": 420, "y": 590, "major": true},
+        {"name": "山海关", "x": 780, "y": 550},
+        {"name": "盛京", "x": 1140, "y": 480},
+        {"name": "梭龙", "x": 1480, "y": 400, "target": true}
+      ],
+      "lines": [
+        {
+          "text": "公元1682年，你随康熙帝东巡出山海关，帐外风雪交加",
+          "spoken": "公元一六八二年，你随康熙帝东巡出山海关，帐外风雪交加"
+        },
+        "你提笔写下：山一程，水一程，身向榆关那畔行，{gold:夜深千帐灯}",
+        "同年秋，你又奉旨深入东北边陲梭龙，冒寒查探边情",
+        "身披一等侍卫朝服，心却早已厌倦了官场倾轧"
+      ],
+      "citation": "《长相思·山一程》",
+      "pause_after": 0.80
+    },
+    {
+      "type": "candle_portrait",
+      "year": "公元 1683",
+      "location": "北京",
+      "age": 29,
+      "header": "家家争唱《饮水词》",
+      "subheader": "康熙二十二年",
+      "character": {
+        "role": "ethnic_scholar",
+        "robe_color": "#CFD8DC",
+        "robe_dark": "#A0B0B8",
+        "collar_style": "side_fasten",
+        "collar_color": "#26384B",
+        "trim_color": "#C4A662",
+        "pattern_color": "#384E64",
+        "sash_color": "#2E4152",
+        "headgear": "fur_hat",
+        "fur_trim": false,
+        "ornaments": "none",
+        "beard": false,
+        "expression": "calm"
+      },
+      "lines": [
+        "虽为当朝宰相长子，你却偏爱结交顾贞观、严绳孙等布衣名士",
+        "你倾力相助流放宁古塔的吴兆骞归乡，从不摆半分权贵架子",
+        "《饮水词》传遍江南，世人惊叹：{gold:家家争唱饮水词}"
+      ],
+      "citation": "《清史稿·文苑传》",
+      "pause_after": 0.78
+    },
+    {
+      "type": "bamboo_slips",
+      "year": "公元 1684",
+      "location": "北京",
+      "age": 30,
+      "historian": "王国维评",
+      "slips": ["自然之眼", "自然之舌", "北宋以来", "一人而已"],
+      "lines": [
+        "后世学者王国维读完你的词集，给出极高评价",
+        "说你以自然之眼观物，以自然之舌言情，{gold:北宋以来，一人而已}",
+        "《清史稿》亦为你立传，赞你才华绝代、淡泊功名"
+      ],
+      "citation": "《人间词话》",
+      "pause_after": 0.80
+    },
+    {
+      "type": "candle_extinguish",
+      "year": "公元 1685",
+      "location": "北京",
+      "age": 31,
+      "header": "公元 1685 年 · 五月三十",
+      "lines": [
+        {
+          "text": "公元1685年五月三十日，恰好是爱妻卢氏的忌日",
+          "spoken": "公元一六八五年五月三十日，恰好是爱妻卢氏的忌日"
+        },
+        "三十一岁的你寒疾骤发，一病不起，悄然告别了人世",
+        "人生若只如初见，你的生命永远停在了{red:三十一岁}"
+      ],
+      "citation": "《清史稿·文苑传》",
+      "pause_after": 0.95
+    },
+    {
+      "type": "hero_finale",
+      "year": "公元 1685",
+      "location": "碌水亭畔",
+      "age": 31,
+      "flags": ["清", "纳"],
+      "motto": ["一往情深", "饮水词人"],
+      "hero_name": "纳兰性德",
+      "character": {
+        "role": "ethnic_noble",
+        "robe_color": "#1E2E42",
+        "robe_dark": "#131F2E",
+        "collar_style": "side_fasten",
+        "collar_color": "#D4A143",
+        "trim_color": "#D9A441",
+        "pattern_color": "#D4A143",
+        "sash_color": "#8E221E",
+        "cape_color": "#5E1D1B",
+        "cape_dark": "#3B100F",
+        "headgear": "official_winter",
+        "fur_trim": true,
+        "fur_color": "#EAE2D3",
+        "ornaments": "coral_beads",
+        "beard": false,
+        "expression": "solemn"
+      },
+      "lines": [
+        "三十一年匆匆一梦，你身在朱门，心却向往清风明月",
+        "你叫纳兰性德，写尽了人间的深情与怅惘",
+        "三百余年后，仍有无数人轻诵你的那句：{gold:人生若只如初见}"
+      ],
+      "citation": "《木兰花·拟古决绝词柬友》",
+      "pause_after": 1.1
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Local D-drive Python & uv environments / caches
+.venv/
+.uv-cache/
+.uv-python/
+.pip-cache/
+.tmp/
+.tmp_preview/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# TTS synthesis audio caches & build outputs
+stories/*/build/
+
+# Large rendered videos & preview logs (keep lightweight cover/sheet JPGs)
+out/*.mp4
+out/*.gif
+out/*.log
+out/preview_*

@@ -1,0 +1,198 @@
+{
+  "title": "李白：绣口一吐，半个盛唐",
+  "hero": "李白",
+  "lifespan": 62,
+  "tts_voice": "zh-CN-YunjianNeural",
+  "tts_rate": "-5%",
+  "tts_pitch": "-2Hz",
+  "scenes": [
+    {
+      "type": "dialogue_edict",
+      "year": "公元 742",
+      "location": "长安",
+      "age": 42,
+      "header": "天宝元年 · 供奉翰林",
+      "scroll_lines": ["帝亲调羹", "供奉翰林"],
+      "left_character": {
+        "role": "emperor",
+        "trim_color": "#D4A143",
+        "cape_color": "#8E221E",
+        "expression": "calm",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "right_character": {
+        "role": "scholar",
+        "robe_color": "#EFEAE0",
+        "collar_color": "#314A6B",
+        "expression": "determined",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        {
+          "text": "公元742年，长安金銮殿上，唐玄宗亲自为你调羹",
+          "spoken": "公元七四二年，长安金銮殿上，唐玄宗亲自为你调羹"
+        },
+        "贺知章读完你的诗篇，惊叹你是天上{gold:谪仙人}",
+        "一纸诏书下达，四十二岁的你奉诏{gold:供奉翰林}"
+      ],
+      "citation": "《新唐书·李白传》",
+      "pause_after": 0.78
+    },
+    {
+      "type": "candle_portrait",
+      "year": "公元 725",
+      "location": "蜀中",
+      "age": 25,
+      "header": "你曾是蜀中仗剑少年",
+      "subheader": "十七年前",
+      "character": {
+        "role": "youth",
+        "robe_color": "#EBE4D5",
+        "collar_color": "#2D4563",
+        "expression": "determined"
+      },
+      "lines": [
+        "可十七年前，你还只是蜀中一名仗剑远游的少年",
+        "十五学剑读百家，二十五岁辞亲出蜀",
+        "一心想凭满腹经纶，{gold:济苍生、安社稷}"
+      ],
+      "citation": "《上安州裴长史书》",
+      "pause_after": 0.75
+    },
+    {
+      "type": "battle_map",
+      "year": "公元 726",
+      "location": "长江万里",
+      "age": 26,
+      "header": "仗剑出蜀 · 漫游大唐",
+      "mountains": [
+        [580, 560, 145],
+        [880, 530, 155],
+        [1180, 590, 130],
+        [1340, 440, 120]
+      ],
+      "waypoints": [
+        {"name": "蜀中", "x": 420, "y": 560, "major": true},
+        {"name": "三峡", "x": 760, "y": 600},
+        {"name": "江夏", "x": 1120, "y": 580},
+        {"name": "金陵", "x": 1480, "y": 480, "target": true}
+      ],
+      "lines": [
+        "你乘一叶扁舟出三峡，过江夏，直下金陵与扬州",
+        "一年之间散金三十余万，专济落魄公子",
+        "万里河山走过，你的诗名{gold:震动整个盛唐}"
+      ],
+      "citation": "《上安州裴长史书》",
+      "pause_after": 0.78
+    },
+    {
+      "type": "scroll_edict",
+      "year": "公元 744",
+      "location": "长安",
+      "age": 44,
+      "header": "天宝三载 · 赐金放还",
+      "scroll_lines": ["赐金放还"],
+      "seal": "唐印",
+      "character": {
+        "role": "scholar",
+        "robe_color": "#EFEAE0",
+        "collar_color": "#314A6B",
+        "expression": "solemn",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        "可翰林院里，皇帝只把你当点缀升平的御用文人",
+        "遭权贵谗毁，不到两载你便主动请还山林",
+        "玄宗{red:赐金放还}，你昂首离京，高歌不事权贵",
+        "同年在洛阳，你遇见了此生挚友{gold:杜甫}"
+      ],
+      "citation": "《新唐书·李白传》",
+      "pause_after": 0.80
+    },
+    {
+      "type": "candle_portrait",
+      "year": "公元 757",
+      "location": "浔阳",
+      "age": 57,
+      "header": "安史乱起 · 蒙冤下狱",
+      "subheader": "至德二载",
+      "character": {
+        "role": "scholar",
+        "robe_color": "#C8C2B4",
+        "collar_color": "#404A58",
+        "expression": "solemn",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        "安史之乱骤起，五十七岁的你怀报国之心入永王李璘幕府",
+        "不料永王兵败被定谋反，你受牵连下浔阳大狱",
+        "朝廷降罪，将你长流万里之外的{red:夜郎}"
+      ],
+      "citation": "《旧唐书·李白传》",
+      "pause_after": 0.80
+    },
+    {
+      "type": "bamboo_slips",
+      "year": "公元 759",
+      "location": "白帝城",
+      "age": 59,
+      "historian": "新唐书记",
+      "slips": ["喜纵横术", "击剑任侠", "轻财重施", "天上谪仙"],
+      "lines": [
+        {
+          "text": "公元759年，行至白帝城忽逢天下大赦",
+          "spoken": "公元七五九年，行至白帝城忽逢天下大赦"
+        },
+        "你放舟东下，写下{gold:轻舟已过万重山}",
+        "正史写你喜纵横术、击剑任侠，虽不偶于世，却从不低头"
+      ],
+      "citation": "《新唐书·李白传》",
+      "pause_after": 0.82
+    },
+    {
+      "type": "candle_extinguish",
+      "year": "公元 762",
+      "location": "当涂",
+      "age": 62,
+      "header": "公元 762 年 · 冬",
+      "lines": [
+        {
+          "text": "公元762年冬，六十二岁的你投奔族叔当涂县令李阳冰",
+          "spoken": "公元七六二年冬，六十二岁的你投奔族叔当涂县令李阳冰"
+        },
+        "临终前，你将平生诗稿尽数托付，写下绝笔《临路歌》",
+        "那年寒冬，一代诗仙{red:病逝于安徽当涂}"
+      ],
+      "citation": "《新唐书·李白传》",
+      "pause_after": 0.95
+    },
+    {
+      "type": "hero_finale",
+      "year": "公元 762",
+      "location": "采石矶",
+      "age": 62,
+      "flags": ["唐", "李"],
+      "motto": ["长风破浪", "直挂云帆"],
+      "hero_name": "李白",
+      "character": {
+        "role": "scholar",
+        "robe_color": "#EFEAE0",
+        "collar_color": "#C9963B",
+        "expression": "determined",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        "六十二载起伏人生，你一生求仕不得，却活成了盛唐最自由的灵魂",
+        "你叫李白，绣口一吐，便是半个盛唐",
+        "千载之后，你的诗篇依然{gold:长风破浪，直挂云帆}"
+      ],
+      "citation": "《新唐书·李白传》",
+      "pause_after": 1.1
+    }
+  ]
+}

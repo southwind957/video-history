@@ -1,0 +1,94 @@
+{
+  "title": "岳飞：三十九岁的精忠报国",
+  "hero": "岳飞",
+  "lifespan": 39,
+  "tts_voice": "zh-CN-YunjianNeural",
+  "tts_rate": "-5%",
+  "tts_pitch": "-2Hz",
+  "scenes": [
+    {
+      "type": "flag_pass",
+      "year": "公元 1140",
+      "location": "朱仙镇",
+      "age": 38,
+      "header": "直捣黄龙 · 距汴京四十五里",
+      "plaque": "朱仙镇",
+      "flags": ["宋", "岳"],
+      "character": {
+        "role": "general_back",
+        "armor_color": "#325848",
+        "armor_dark": "#1F3A2F",
+        "cape_color": "#B82924",
+        "helmet_color": "#B8C0CA"
+      },
+      "subtitle": "公元1140年，朱仙镇大捷，你离收复故都开封只剩{gold:四十五里}",
+      "narration": "公元一一四零年，你在郾城与朱仙镇连破金军铁浮屠，距离收复故都开封，只剩最后四十五里。",
+      "citation": "《宋史·岳飞传》",
+      "pause_after": 0.75
+    },
+    {
+      "type": "dialogue_edict",
+      "year": "公元 1140",
+      "location": "临安",
+      "age": 38,
+      "header": "一日奉十二道金牌",
+      "scroll_lines": ["速即班师", "不得延误"],
+      "left_character": {
+        "role": "emperor",
+        "trim_color": "#D4A143",
+        "cape_color": "#8E221E",
+        "expression": "solemn",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "right_character": {
+        "role": "general",
+        "armor_color": "#325848",
+        "armor_dark": "#1F3A2F",
+        "cape_color": "#B82924",
+        "helmet_color": "#B8C0CA",
+        "expression": "solemn",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "subtitle": "可临安一天连发{red:十二道金牌}，你含泪叹息：十年之功，废于一旦",
+      "narration": "可临安朝廷一天之内连发十二道金牌命你班师，你含泪叹息，十年之功，废于一旦。",
+      "citation": "《宋史·岳飞传》",
+      "pause_after": 0.80
+    },
+    {
+      "type": "candle_extinguish",
+      "year": "公元 1142",
+      "location": "风波亭",
+      "age": 39,
+      "header": "公元 1142 年 · 腊月",
+      "subtitle": "三十九岁那年冬夜，你在风波亭写下八个字：{red:天日昭昭，天日昭昭}",
+      "narration": "三十九岁那年冬夜，你在风波亭写下天日昭昭四个字，含冤遇害。",
+      "citation": "《宋史·岳飞传》",
+      "pause_after": 0.90
+    },
+    {
+      "type": "hero_finale",
+      "year": "公元 1142",
+      "location": "西湖畔",
+      "age": 39,
+      "flags": ["宋", "岳"],
+      "motto": ["还我河山", "精忠报国"],
+      "hero_name": "岳飞",
+      "character": {
+        "role": "general",
+        "armor_color": "#325848",
+        "armor_dark": "#1F3A2F",
+        "cape_color": "#B82924",
+        "helmet_color": "#B8C0CA",
+        "expression": "determined",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "subtitle": "你叫岳飞，一生只认四个字：{gold:还我河山}",
+      "narration": "三十九年短暂人生，你叫岳飞，一生只认四个字，还我河山。",
+      "citation": "《宋史·岳飞传》",
+      "pause_after": 1.0
+    }
+  ]
+}

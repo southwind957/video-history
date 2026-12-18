@@ -1,0 +1,209 @@
+{
+  "title": "于谦：要留清白在人间（逐句同步多幕版）",
+  "hero": "于谦",
+  "lifespan": 60,
+  "tts_voice": "zh-CN-YunjianNeural",
+  "tts_rate": "-5%",
+  "tts_pitch": "-2Hz",
+  "hook": {
+    "eyebrow": "明朝最冤的一个人",
+    "kicker": "他救了大明",
+    "kicker_sub": "却被大明处死",
+    "montage": [4, 3, 6],
+    "tts_rate": "+8%",
+    "lines": [
+      "他守住京城，{gold:救下了整个大明}",
+      "八年后皇帝复位，{red:当天就把他打入大牢}",
+      { "text": "他到底做错了什么？", "kicker": "他做错了什么？", "kicker_sub": "" }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "flag_pass",
+      "year": "公元 1449",
+      "location": "德胜门",
+      "age": 52,
+      "header": "保卫京师",
+      "plaque": "德胜门",
+      "flags": ["明", "于"],
+      "character": {
+        "role": "general_back",
+        "armor_color": "#2E4C66",
+        "armor_dark": "#1C3144",
+        "cape_color": "#B62B24",
+        "helmet_color": "#B4BCC6"
+      },
+      "lines": [
+        {
+          "text": "公元1449年十月，瓦剌大军兵临北京城下",
+          "spoken": "公元一四四九年十月，瓦剌大军兵临北京城下"
+        },
+        "你身披铁甲立于德胜门外，下令紧闭城门",
+        "与大明江山{gold:背水一战}"
+      ],
+      "citation": "《明史·于谦传》",
+      "pause_after": 0.78
+    },
+    {
+      "type": "candle_portrait",
+      "year": "公元 1409",
+      "location": "钱塘",
+      "age": 12,
+      "header": "你曾是钱塘读书少年",
+      "subheader": "四十年前",
+      "character": {
+        "role": "youth",
+        "robe_color": "#DDD5C5",
+        "collar_color": "#334B66",
+        "expression": "determined"
+      },
+      "lines": [
+        "可四十年前，你还只是杭州钱塘的一名读书少年",
+        "提笔写下《石灰吟》",
+        "粉骨碎身浑不怕，{gold:要留清白在人间}"
+      ],
+      "citation": "《于忠肃集·石灰吟》",
+      "pause_after": 0.75
+    },
+    {
+      "type": "scroll_edict",
+      "year": "公元 1430",
+      "location": "河南山西",
+      "age": 33,
+      "header": "巡抚两省 · 十九载清风",
+      "scroll_lines": ["两袖清风"],
+      "seal": "明印",
+      "character": {
+        "role": "scholar",
+        "robe_color": "#D6CEBE",
+        "collar_color": "#2B425B",
+        "expression": "calm",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        "宣德五年，三十三岁的你奉命巡抚河南与山西",
+        "这一干，就是整整十九年",
+        "你赈灾平粜，轻骑简从",
+        "每次进京奏事从不带土仪，人称{gold:两袖清风}"
+      ],
+      "citation": "《明史·于谦传》",
+      "pause_after": 0.78
+    },
+    {
+      "type": "dialogue_edict",
+      "year": "公元 1449",
+      "location": "北京",
+      "age": 52,
+      "header": "土木之变 · 力斥南迁",
+      "scroll_lines": ["言南迁者", "可斩也"],
+      "left_character": {
+        "role": "emperor",
+        "trim_color": "#D4A143",
+        "cape_color": "#8E221E",
+        "expression": "solemn",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "right_character": {
+        "role": "scholar",
+        "robe_color": "#9E2A24",
+        "collar_color": "#D4A143",
+        "expression": "stern",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        "正统十四年土木堡惨败，明英宗被俘，朝野惊惶",
+        "有人主张效仿南宋南迁避祸",
+        "你在朝堂厉声断喝：{red:言南迁者，可斩也！}",
+        "随后辅佐景泰帝即位，受命总督京师军务"
+      ],
+      "citation": "《明史·于谦传》",
+      "pause_after": 0.82
+    },
+    {
+      "type": "battle_map",
+      "year": "公元 1449",
+      "location": "京师九门",
+      "age": 52,
+      "header": "京师保卫战 · 血战五日",
+      "mountains": [
+        [620, 560, 140],
+        [950, 510, 160],
+        [1280, 620, 130],
+        [1320, 390, 120]
+      ],
+      "waypoints": [
+        {"name": "大同", "x": 420, "y": 460, "major": true},
+        {"name": "土木堡", "x": 780, "y": 420},
+        {"name": "紫荆关", "x": 1100, "y": 600},
+        {"name": "德胜门", "x": 1480, "y": 480, "target": true}
+      ],
+      "lines": [
+        "瓦剌太师也先攻破紫荆关，长驱直入逼近京城",
+        "你调集二十二万大军列阵九门之外",
+        "在德胜门设伏，火铳齐发，血战五日{gold:击退瓦剌铁骑}"
+      ],
+      "citation": "《明史·于谦传》",
+      "pause_after": 0.80
+    },
+    {
+      "type": "bamboo_slips",
+      "year": "公元 1457",
+      "location": "北京",
+      "age": 60,
+      "historian": "明史评说",
+      "slips": ["忠心义烈", "与日月争光", "性故刚直", "不避嫌怨"],
+      "lines": [
+        "《明史》赞你忠心义烈，{gold:与日月争光}",
+        "但也如实写下你性情刚直，不避嫌怨",
+        "你掌兵部八年整饬边防从不徇私，最终触怒了权贵"
+      ],
+      "citation": "《明史·于谦传》",
+      "pause_after": 0.82
+    },
+    {
+      "type": "candle_extinguish",
+      "year": "公元 1457",
+      "location": "北京",
+      "age": 60,
+      "header": "公元 1457 年 · 正月",
+      "lines": [
+        {
+          "text": "公元1457年正月，夺门之变突发，徐有贞构陷于你",
+          "spoken": "公元一四五七年正月，夺门之变突发，徐有贞构陷于你"
+        },
+        "正月二十二日，六十岁的你含冤弃市",
+        "官吏前去抄家，只见{red:家无余资}",
+        "死之日，阴霾四合，天下冤之"
+      ],
+      "citation": "《明史·于谦传》",
+      "pause_after": 0.95
+    },
+    {
+      "type": "hero_finale",
+      "year": "公元 1457",
+      "location": "西湖畔",
+      "age": 60,
+      "flags": ["明", "于"],
+      "motto": ["粉骨碎身", "要留清白"],
+      "hero_name": "于谦",
+      "character": {
+        "role": "scholar",
+        "robe_color": "#9E2A24",
+        "collar_color": "#D4A143",
+        "expression": "determined",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        "六十年人生，一腔热血，后世朝廷为你平反，赐谥忠肃",
+        "你叫于谦，以一身铁骨撑起危难社稷",
+        "真把少年时的誓言，{gold:留在了人间}"
+      ],
+      "citation": "《明史·于谦传》",
+      "pause_after": 1.1
+    }
+  ]
+}

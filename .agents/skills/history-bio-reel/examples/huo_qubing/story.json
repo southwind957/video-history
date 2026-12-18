@@ -1,0 +1,161 @@
+{
+  "title": "霍去病：二十四岁的冠军侯",
+  "hero": "霍去病",
+  "lifespan": 24,
+  "tts_voice": "zh-CN-YunjianNeural",
+  "tts_rate": "-5%",
+  "tts_pitch": "-2Hz",
+  "scenes": [
+    {
+      "type": "flag_pass",
+      "year": "公元前 119",
+      "location": "狼居胥山",
+      "age": 22,
+      "header": "封狼居胥",
+      "plaque": "漠北",
+      "flags": ["汉", "霍"],
+      "character": {
+        "role": "general_back",
+        "armor_color": "#2E6A4E",
+        "armor_dark": "#1D4633",
+        "cape_color": "#B82924",
+        "helmet_color": "#B4BCC6"
+      },
+      "subtitle": "公元前119年，漠北狼居胥山，你祭天封礼，把匈奴打得{gold:远遁大漠}",
+      "narration": "公元前一百一十九年，漠北狼居胥山，你祭天封礼，把匈奴打得远遁大漠。",
+      "citation": "《史记·卫将军骠骑列传》",
+      "pause_after": 0.75
+    },
+    {
+      "type": "candle_portrait",
+      "year": "公元前 140",
+      "location": "平阳",
+      "age": 1,
+      "header": "你本是平阳侯府的私生子",
+      "subheader": "二十一年前",
+      "character": {
+        "role": "youth",
+        "robe_color": "#DDD5C5",
+        "collar_color": "#384B63",
+        "expression": "solemn"
+      },
+      "subtitle": "可二十一年前，你只是平阳侯府里，连父亲都不敢认的{red:私生子}",
+      "narration": "可二十一年前，你只是平阳侯府里，一个连父亲都不敢认的私生子。",
+      "citation": "《汉书·卫青霍去病传》",
+      "pause_after": 0.72
+    },
+    {
+      "type": "scroll_edict",
+      "year": "公元前 123",
+      "location": "漠南",
+      "age": 18,
+      "header": "八百骑兵 · 封冠军侯",
+      "scroll_lines": ["冠军侯"],
+      "seal": "汉印",
+      "character": {
+        "role": "general",
+        "armor_color": "#2E6A4E",
+        "armor_dark": "#1D4633",
+        "cape_color": "#BC2A24",
+        "helmet_color": "#B2BAC4",
+        "expression": "determined",
+        "beard": false
+      },
+      "subtitle": "十八岁初上战场，八百骑奔袭数百里斩首两千，汉武帝封你：{gold:冠军侯}",
+      "narration": "十八岁第一次上战场，你只带八百骑兵，奔袭数百里斩首两千，汉武帝封你为，冠军侯。",
+      "citation": "《史记·卫将军骠骑列传》",
+      "pause_after": 0.78
+    },
+    {
+      "type": "battle_map",
+      "year": "公元前 121",
+      "location": "河西走廊",
+      "age": 20,
+      "header": "两征河西 · 孤军千里",
+      "waypoints": [
+        {"name": "长安", "x": 1520, "y": 710, "major": true},
+        {"name": "陇西", "x": 1220, "y": 625},
+        {"name": "焉支山", "x": 860, "y": 510},
+        {"name": "祁连山", "x": 520, "y": 420, "target": true}
+      ],
+      "subtitle": "二十岁两征河西，孤军深入上千里，打通{gold:河西走廊}",
+      "narration": "二十岁两征河西，你孤军深入上千里，打通河西走廊，让匈奴哀歌失我祁连山。",
+      "citation": "《汉书·霍去病传》",
+      "pause_after": 0.75
+    },
+    {
+      "type": "dialogue_edict",
+      "year": "公元前 120",
+      "location": "长安",
+      "age": 21,
+      "header": "帝欲治第 · 你却婉拒",
+      "scroll_lines": ["匈奴未灭", "何以家为"],
+      "left_character": {
+        "role": "emperor",
+        "trim_color": "#D4A143",
+        "cape_color": "#8E221E",
+        "expression": "calm",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "right_character": {
+        "role": "general",
+        "armor_color": "#2E6A4E",
+        "armor_dark": "#1D4633",
+        "cape_color": "#BC2A24",
+        "helmet_color": "#B2BAC4",
+        "expression": "determined",
+        "beard": false
+      },
+      "subtitle": "汉武帝想为你修一座大宅，你只回了一句：{gold:匈奴未灭，何以家为}",
+      "narration": "汉武帝想为你修一座大宅，你却只回了一句话，匈奴未灭，何以家为。",
+      "citation": "《史记·卫将军骠骑列传》",
+      "pause_after": 0.80
+    },
+    {
+      "type": "bamboo_slips",
+      "year": "公元前 119",
+      "location": "漠北",
+      "age": 22,
+      "historian": "司马迁说",
+      "slips": ["少言不泄", "有气敢任", "然少而侍中", "贵不省士"],
+      "subtitle": "正史也写你{red:贵不省士}，可你打仗从不泥古，只信顾方略何如耳",
+      "narration": "正史也毫不客气地写你贵不省士，不体恤底层士兵。可你打仗从不死守旧兵法，只信顾方略何如耳。",
+      "citation": "《史记·卫将军骠骑列传》",
+      "pause_after": 0.80
+    },
+    {
+      "type": "candle_extinguish",
+      "year": "公元前 117",
+      "location": "长安",
+      "age": 24,
+      "header": "公元前 117 年 · 秋",
+      "subtitle": "公元前117年秋，你病逝长安，年仅{red:二十四岁}",
+      "narration": "公元前一百一十七年秋，你病逝长安，年仅二十四岁。生命刻度，停在了最滚烫的那一年。",
+      "citation": "《汉书·霍去病传》",
+      "pause_after": 0.95
+    },
+    {
+      "type": "hero_finale",
+      "year": "公元前 117",
+      "location": "茂陵",
+      "age": 24,
+      "flags": ["汉", "霍"],
+      "motto": ["封狼居胥", "饮马瀚海"],
+      "hero_name": "霍去病",
+      "character": {
+        "role": "general",
+        "armor_color": "#2E6A4E",
+        "armor_dark": "#1D4633",
+        "cape_color": "#BC2A24",
+        "helmet_color": "#B2BAC4",
+        "expression": "determined",
+        "beard": false
+      },
+      "subtitle": "你叫霍去病，却把汉家的旗帜，插到了{gold:北方的尽头}",
+      "narration": "二十四年人生，六年纵横大漠。你叫霍去病，却把汉家的旗帜，插到了北方的尽头。",
+      "citation": "《史记·卫将军骠骑列传》",
+      "pause_after": 1.1
+    }
+  ]
+}

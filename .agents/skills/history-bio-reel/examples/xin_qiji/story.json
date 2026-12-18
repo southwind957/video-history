@@ -1,0 +1,97 @@
+{
+  "title": "辛弃疾：醉里挑灯看剑",
+  "hero": "辛弃疾",
+  "lifespan": 68,
+  "tts_voice": "zh-CN-YunjianNeural",
+  "tts_rate": "-5%",
+  "tts_pitch": "-2Hz",
+  "scenes": [
+    {
+      "type": "flag_pass",
+      "year": "公元 1162",
+      "location": "山东",
+      "age": 23,
+      "header": "五十骑闯五万大营",
+      "plaque": "金营",
+      "flags": ["宋", "辛"],
+      "character": {
+        "role": "general_back",
+        "armor_color": "#385068",
+        "armor_dark": "#233548",
+        "cape_color": "#A62622",
+        "helmet_color": "#A8B0BA"
+      },
+      "subtitle": "二十三岁那年，你带五十骑直闯五万金营，活捉叛徒{gold:直奔临安}",
+      "narration": "公元一一六二年，二十三岁的你只带五十骑，夜闯五万金军大营，活捉叛徒张安国，一路南归临安。",
+      "citation": "《宋史·辛弃疾传》",
+      "pause_after": 0.75
+    },
+    {
+      "type": "scroll_edict",
+      "year": "公元 1165",
+      "location": "建康",
+      "age": 26,
+      "header": "美芹十论 · 却无人愿听",
+      "scroll_lines": ["美芹十论"],
+      "seal": "奏疏",
+      "character": {
+        "role": "scholar",
+        "robe_color": "#D8D0C0",
+        "collar_color": "#2E435A",
+        "expression": "determined",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "subtitle": "你写下万言北伐方略《美芹十论》，朝廷却只想{red:偏安江南}",
+      "narration": "你熬夜写下万言北伐方略美芹十论，可南宋朝廷只想偏安江南，把你一次次外放做文官。",
+      "citation": "《稼轩长短句》",
+      "pause_after": 0.75
+    },
+    {
+      "type": "bamboo_slips",
+      "year": "公元 1188",
+      "location": "上饶",
+      "age": 49,
+      "historian": "醉里写词",
+      "slips": ["醉里挑灯看剑", "梦回吹角连营", "了却君王天下事", "可怜白发生"],
+      "subtitle": "赋闲带湖近二十年，你把没打完的仗，全写成了{gold:词中之龙}",
+      "narration": "赋闲带湖近二十年，你每天擦拭宝剑，把没能上阵打完的仗，全写成了惊天动地的豪放词。",
+      "citation": "《破阵子·为陈同甫赋壮词以寄之》",
+      "pause_after": 0.80
+    },
+    {
+      "type": "candle_extinguish",
+      "year": "公元 1207",
+      "location": "铅山",
+      "age": 68,
+      "header": "公元 1207 年 · 秋",
+      "subtitle": "六十八岁病榻临终，你大呼三声{red:杀贼}，溘然长逝",
+      "narration": "六十八岁那年秋天，你躺在铅山病榻上，临终前大呼三声杀贼，至死没能再踏回北方故土。",
+      "citation": "《宋史·辛弃疾传》",
+      "pause_after": 0.90
+    },
+    {
+      "type": "hero_finale",
+      "year": "公元 1207",
+      "location": "铅山",
+      "age": 68,
+      "flags": ["宋", "辛"],
+      "motto": ["醉里挑灯看剑", "梦回吹角连营"],
+      "hero_name": "辛弃疾",
+      "character": {
+        "role": "general",
+        "armor_color": "#385068",
+        "armor_dark": "#233548",
+        "cape_color": "#A62622",
+        "helmet_color": "#A8B0BA",
+        "expression": "solemn",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "subtitle": "世人只当你是一代词宗，却忘了你本想做{gold:收复中原的将军}",
+      "narration": "世人只当你是一代词宗，却忘了你一生最想做的，是收复中原的将军。",
+      "citation": "《宋史·辛弃疾传》",
+      "pause_after": 1.0
+    }
+  ]
+}

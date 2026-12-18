@@ -1,0 +1,310 @@
+{
+  "title": "仓央嘉措：世间安得双全法（逐句同步多幕版）",
+  "hero": "仓央嘉措",
+  "lifespan": 24,
+  "tts_voice": "zh-CN-YunjianNeural",
+  "tts_rate": "-5%",
+  "tts_pitch": "-2Hz",
+  "cover": {
+    "ratio": "9:16",
+    "badge": "公元 1683 — 1706",
+    "eyebrow": "雪域最孤独的活佛",
+    "seal": "道歌",
+    "subline": "世间安得双全法   |   《仓央嘉措情歌》",
+    "character": {
+      "role": "ethnic_noble",
+      "robe_color": "#234B61",
+      "robe_dark": "#173242",
+      "collar_style": "side_fasten",
+      "collar_color": "#D4A143",
+      "trim_color": "#D9A441",
+      "pattern_color": "#E2B75B",
+      "sash_color": "#9E2A24",
+      "cape_color": "#6E1D1A",
+      "cape_dark": "#47110F",
+      "headgear": "fur_hat",
+      "fur_trim": true,
+      "fur_color": "#EAE2D3",
+      "braids": true,
+      "ornaments": "coral_beads",
+      "beard": false,
+      "expression": "solemn"
+    }
+  },
+  "hook": {
+    "eyebrow": "雪域最孤独的活佛",
+    "kicker": "白天是雪域法王",
+    "kicker_sub": "夜晚是拉萨情郎",
+    "montage": [0, 3, 6],
+    "tts_rate": "+8%",
+    "lines": [
+      "白天，他是布达拉宫里{gold:万人朝拜的雪域法王}",
+      "夜晚，他却脱下袈裟，{red:化名情郎夜游拉萨街头}",
+      {
+        "text": "二十四岁神秘消失在青海湖畔，他究竟经历了什么？",
+        "kicker": "他究竟经历了什么？",
+        "kicker_sub": ""
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "scroll_edict",
+      "year": "公元 1697",
+      "location": "布达拉宫",
+      "age": 15,
+      "header": "十五岁坐床 · 雪域法王",
+      "scroll_lines": ["六世达赖"],
+      "seal": "雪域",
+      "character": {
+        "role": "ethnic_scholar",
+        "robe_color": "#7E1F1B",
+        "robe_dark": "#541310",
+        "collar_style": "cross",
+        "collar_color": "#D9A441",
+        "trim_color": "#D9A441",
+        "pattern_color": "#E6B422",
+        "sash_color": "#A62C22",
+        "cape_color": "#6A1916",
+        "cape_dark": "#450F0D",
+        "headgear": "gelug_hat",
+        "fur_trim": false,
+        "braids": false,
+        "ornaments": "coral_beads",
+        "beard": false,
+        "expression": "solemn"
+      },
+      "lines": [
+        {
+          "text": "公元1697年，十五岁的你被迎入布达拉宫",
+          "spoken": "公元一六九七年，十五岁的你被迎入布达拉宫"
+        },
+        "在红山之巅坐床，成为{gold:六世达赖喇嘛}",
+        "从此，连窗外的风雪都要按戒律吹拂"
+      ],
+      "citation": "《第六世达赖喇嘛传》",
+      "pause_after": 0.78
+    },
+    {
+      "type": "candle_portrait",
+      "year": "公元 1683",
+      "location": "藏南门隅",
+      "age": 10,
+      "header": "你曾是门隅自由少年",
+      "subheader": "十四年前",
+      "character": {
+        "role": "ethnic_scholar",
+        "robe_color": "#8E3A2E",
+        "robe_dark": "#63261D",
+        "collar_style": "side_fasten",
+        "collar_color": "#C8A872",
+        "trim_color": "#C8A872",
+        "pattern_color": "#D4A143",
+        "sash_color": "#3D5A6C",
+        "headgear": "none",
+        "fur_trim": false,
+        "braids": false,
+        "ornaments": "coral_beads",
+        "beard": false,
+        "expression": "calm"
+      },
+      "lines": [
+        "可十四年前，你还只是藏南门隅的农家少年",
+        "因五世达赖圆寂被秘不发丧十五年",
+        "直到少年时，你才被迫告别故乡{gold:步入红墙}"
+      ],
+      "citation": "《第六世达赖喇嘛传》",
+      "pause_after": 0.75
+    },
+    {
+      "type": "scroll_edict",
+      "year": "公元 1700",
+      "location": "拉萨八廓街",
+      "age": 18,
+      "header": "微服夜游 · 宕桑旺波",
+      "scroll_lines": ["东山顶上", "白白月亮"],
+      "seal": "情歌",
+      "character": {
+        "role": "ethnic_noble",
+        "robe_color": "#234B61",
+        "robe_dark": "#173242",
+        "collar_style": "side_fasten",
+        "collar_color": "#D4A143",
+        "trim_color": "#D9A441",
+        "pattern_color": "#E2B75B",
+        "sash_color": "#9E2A24",
+        "cape_color": "#6E1D1A",
+        "cape_dark": "#47110F",
+        "headgear": "fur_hat",
+        "fur_trim": true,
+        "fur_color": "#EAE2D3",
+        "braids": true,
+        "ornaments": "coral_beads",
+        "beard": false,
+        "expression": "calm"
+      },
+      "lines": [
+        "布达拉宫的高墙，终究锁不住一颗自由的心",
+        "夜幕降临，你换上俗装，{gold:化名宕桑旺波}",
+        "步入八廓街雪夜，为心上人写下道歌",
+        "从东山顶上，升起{gold:白白的月亮}"
+      ],
+      "citation": "《仓央嘉措情歌》",
+      "pause_after": 0.78
+    },
+    {
+      "type": "dialogue_edict",
+      "year": "公元 1702",
+      "location": "扎什伦布寺",
+      "age": 20,
+      "header": "交还戒律 · 不负如来不负卿",
+      "scroll_lines": ["不负如来", "不负卿"],
+      "left_character": {
+        "role": "ethnic_scholar",
+        "robe_color": "#7E1F1B",
+        "robe_dark": "#541310",
+        "collar_style": "cross",
+        "collar_color": "#D9A441",
+        "trim_color": "#D9A441",
+        "pattern_color": "#E6B422",
+        "sash_color": "#A62C22",
+        "cape_color": "#6A1916",
+        "cape_dark": "#450F0D",
+        "headgear": "gelug_hat",
+        "fur_trim": false,
+        "braids": false,
+        "ornaments": "coral_beads",
+        "beard": true,
+        "beard_style": "short",
+        "expression": "solemn"
+      },
+      "right_character": {
+        "role": "ethnic_scholar",
+        "robe_color": "#7E1F1B",
+        "robe_dark": "#541310",
+        "collar_style": "cross",
+        "collar_color": "#D9A441",
+        "trim_color": "#D9A441",
+        "pattern_color": "#E6B422",
+        "sash_color": "#A62C22",
+        "cape_color": "#6A1916",
+        "cape_dark": "#450F0D",
+        "headgear": "gelug_hat",
+        "fur_trim": false,
+        "braids": false,
+        "ornaments": "coral_beads",
+        "beard": false,
+        "expression": "determined"
+      },
+      "lines": [
+        {
+          "text": "公元1702年，二十岁的你赴日喀则拜见班禅大师",
+          "spoken": "公元一七零二年，二十岁的你赴日喀则拜见班禅大师"
+        },
+        "顶着满朝非议，你毅然{red:交还了沙弥戒}",
+        "从此既不愿背弃信仰，也不肯辜负真情",
+        "世间安得双全法，{gold:不负如来不负卿}"
+      ],
+      "citation": "《仓央嘉措道歌》",
+      "pause_after": 0.82
+    },
+    {
+      "type": "battle_map",
+      "year": "公元 1705",
+      "location": "拉萨至青海",
+      "age": 23,
+      "header": "政变风云 · 押解北上",
+      "mountains": [
+        [520, 620, 130],
+        [860, 560, 155],
+        [1180, 510, 145],
+        [1420, 620, 125]
+      ],
+      "waypoints": [
+        {"name": "门隅", "x": 420, "y": 660},
+        {"name": "拉萨", "x": 740, "y": 580, "major": true},
+        {"name": "那曲", "x": 1100, "y": 490},
+        {"name": "青海湖", "x": 1480, "y": 440, "target": true}
+      ],
+      "lines": [
+        {
+          "text": "公元1705年，和硕特部拉藏汗在拉萨发动兵变",
+          "spoken": "公元一七零五年，和硕特部拉藏汗在拉萨发动兵变"
+        },
+        "第巴桑结嘉措被杀，你被{red:废黜并押解北上}",
+        "茫茫风雪路上，二十三岁的你回头望向布达拉宫"
+      ],
+      "citation": "《清圣祖实录》",
+      "pause_after": 0.80
+    },
+    {
+      "type": "bamboo_slips",
+      "year": "公元 1706",
+      "location": "北行途中",
+      "age": 24,
+      "historian": "绝笔道歌",
+      "slips": ["洁白仙鹤", "借我双翅", "不飞远方", "理塘就回"],
+      "lines": [
+        "押解途中，你望见天际掠过一群白鹤",
+        "口占绝笔：洁白的仙鹤啊，{gold:请把双翅借给我}",
+        "不往远处飞去，只到理塘转一圈就回"
+      ],
+      "citation": "《仓央嘉措道歌》",
+      "pause_after": 0.82
+    },
+    {
+      "type": "candle_extinguish",
+      "year": "公元 1706",
+      "location": "青海湖畔",
+      "age": 24,
+      "header": "公元 1706 年 · 青海湖畔",
+      "shots": ["wide", "candle", "wide", "epitaph"],
+      "lines": [
+        {
+          "text": "公元1706年冬，行至青海湖畔，你骤然离世",
+          "spoken": "公元一七零六年冬，行至青海湖畔，你骤然离世"
+        },
+        "官方记载病逝，民间却传你{gold:遁世远游}",
+        "后来七世达赖果然在理塘寻访而至，应了那首绝笔诗",
+        "二十四年如梦一现，{red:风雪终归苍茫}"
+      ],
+      "citation": "《清圣祖实录》",
+      "pause_after": 0.95
+    },
+    {
+      "type": "hero_finale",
+      "year": "公元 1706",
+      "location": "雪域高原",
+      "age": 24,
+      "flags": ["藏", "诗"],
+      "motto": ["不负如来", "不负卿"],
+      "hero_name": "仓央嘉措",
+      "character": {
+        "role": "ethnic_noble",
+        "robe_color": "#234B61",
+        "robe_dark": "#173242",
+        "collar_style": "side_fasten",
+        "collar_color": "#D4A143",
+        "trim_color": "#D9A441",
+        "pattern_color": "#E2B75B",
+        "sash_color": "#9E2A24",
+        "cape_color": "#6E1D1A",
+        "cape_dark": "#47110F",
+        "headgear": "fur_hat",
+        "fur_trim": true,
+        "fur_color": "#EAE2D3",
+        "braids": true,
+        "ornaments": "coral_beads",
+        "beard": false,
+        "expression": "determined"
+      },
+      "lines": [
+        "三百年过去，雪域高原的风依然吹过八廓街",
+        "你叫仓央嘉措，半生身不由己，却把真情留给世人",
+        "世间安得双全法，{gold:不负如来不负卿}"
+      ],
+      "citation": "《仓央嘉措情歌》",
+      "pause_after": 1.0
+    }
+  ]
+}
