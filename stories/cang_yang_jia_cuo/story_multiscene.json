@@ -3,14 +3,16 @@
   "hero": "仓央嘉措",
   "lifespan": 24,
   "tts_voice": "zh-CN-YunjianNeural",
-  "tts_rate": "-5%",
+  "tts_rate": "+0%",
   "tts_pitch": "-2Hz",
   "cover": {
     "ratio": "9:16",
     "badge": "公元 1683 — 1706",
-    "eyebrow": "雪域最孤独的活佛",
+    "eyebrow": "瞒了康熙十五年的雪域迷局",
+    "tagline": "秘不发丧十五年",
+    "tagline_sub": "藏在红尘的转世灵童",
     "seal": "道歌",
-    "subline": "世间安得双全法   |   《仓央嘉措情歌》",
+    "subline": "不负如来不负卿   |   《仓央嘉措情歌》",
     "character": {
       "role": "ethnic_noble",
       "robe_color": "#234B61",
@@ -32,30 +34,62 @@
     }
   },
   "hook": {
-    "eyebrow": "雪域最孤独的活佛",
-    "kicker": "白天是雪域法王",
-    "kicker_sub": "夜晚是拉萨情郎",
-    "montage": [0, 3, 6],
-    "tts_rate": "+8%",
+    "eyebrow": "瞒了康熙十五年的雪域迷局",
+    "kicker": "秘不发丧十五年",
+    "kicker_sub": "灵童久居红尘",
+    "montage": [1, 3],
+    "tts_rate": "+5%",
+    "pause_after": 0.22,
     "lines": [
-      "白天，他是布达拉宫里{gold:万人朝拜的雪域法王}",
-      "夜晚，他却脱下袈裟，{red:化名情郎夜游拉萨街头}",
+      "五世达赖圆寂整整十五年，布达拉宫{red:却秘不发丧}",
       {
-        "text": "二十四岁神秘消失在青海湖畔，他究竟经历了什么？",
-        "kicker": "他究竟经历了什么？",
-        "kicker_sub": ""
+        "text": "直到纸包不住火，权臣才匆忙把{gold:已在山村长到十四岁的灵童}迎进宫中",
+        "kicker": "十四岁转世灵童",
+        "kicker_sub": "匆忙迎入布达拉宫"
       }
     ]
   },
   "scenes": [
     {
+      "type": "candle_portrait",
+      "year": "公元 1697",
+      "location": "藏南门隅",
+      "age": 14,
+      "header": "迟来十四年的迎请",
+      "subheader": "秘不发丧第十五年",
+      "character": {
+        "role": "ethnic_scholar",
+        "robe_color": "#8E3A2E",
+        "robe_dark": "#63261D",
+        "collar_style": "side_fasten",
+        "collar_color": "#C8A872",
+        "trim_color": "#C8A872",
+        "pattern_color": "#D4A143",
+        "sash_color": "#3D5A6C",
+        "headgear": "none",
+        "fur_trim": false,
+        "braids": false,
+        "ornaments": "coral_beads",
+        "beard": false,
+        "expression": "calm"
+      },
+      "lines": [
+        "那个在山谷红尘里长到十四岁的转世灵童，正是你",
+        "此时的你早有心上人，只想在门隅山村平淡度日",
+        "可权臣桑结嘉措瞒着康熙整整十五年，纸终于包不住火",
+        "为了稳住大局，他终于派人把你秘密迎进了{gold:拉萨}"
+      ],
+      "citation": "《第六世达赖喇嘛传》",
+      "pause_after": 0.45
+    },
+    {
       "type": "scroll_edict",
       "year": "公元 1697",
       "location": "布达拉宫",
       "age": 15,
-      "header": "十五岁坐床 · 雪域法王",
-      "scroll_lines": ["六世达赖"],
-      "seal": "雪域",
+      "header": "红墙金殿 · 镀金囚笼",
+      "scroll_lines": ["秘不发丧", "欺君大罪"],
+      "seal": "密诏",
       "character": {
         "role": "ethnic_scholar",
         "robe_color": "#7E1F1B",
@@ -76,54 +110,24 @@
       },
       "lines": [
         {
-          "text": "公元1697年，十五岁的你被迎入布达拉宫",
-          "spoken": "公元一六九七年，十五岁的你被迎入布达拉宫"
+          "text": "公元1697年，你被匆忙迎上布达拉宫坐床",
+          "spoken": "公元一六九七年，你被匆忙迎上布达拉宫坐床"
         },
-        "在红山之巅坐床，成为{gold:六世达赖喇嘛}",
-        "从此，连窗外的风雪都要按戒律吹拂"
+        "披上黄帽袈裟时，你连经文都还没背熟",
+        "更致命的是，北京的康熙帝已经察觉猫腻，震怒追查",
+        "你坐在一场{red:欺君大罪的火山口上}，连见初恋一面都是死罪"
       ],
       "citation": "《第六世达赖喇嘛传》",
-      "pause_after": 0.78
-    },
-    {
-      "type": "candle_portrait",
-      "year": "公元 1683",
-      "location": "藏南门隅",
-      "age": 10,
-      "header": "你曾是门隅自由少年",
-      "subheader": "十四年前",
-      "character": {
-        "role": "ethnic_scholar",
-        "robe_color": "#8E3A2E",
-        "robe_dark": "#63261D",
-        "collar_style": "side_fasten",
-        "collar_color": "#C8A872",
-        "trim_color": "#C8A872",
-        "pattern_color": "#D4A143",
-        "sash_color": "#3D5A6C",
-        "headgear": "none",
-        "fur_trim": false,
-        "braids": false,
-        "ornaments": "coral_beads",
-        "beard": false,
-        "expression": "calm"
-      },
-      "lines": [
-        "可十四年前，你还只是藏南门隅的农家少年",
-        "因五世达赖圆寂被秘不发丧十五年",
-        "直到少年时，你才被迫告别故乡{gold:步入红墙}"
-      ],
-      "citation": "《第六世达赖喇嘛传》",
-      "pause_after": 0.75
+      "pause_after": 0.48
     },
     {
       "type": "scroll_edict",
       "year": "公元 1700",
       "location": "拉萨八廓街",
       "age": 18,
-      "header": "微服夜游 · 宕桑旺波",
-      "scroll_lines": ["东山顶上", "白白月亮"],
-      "seal": "情歌",
+      "header": "雪夜脚印 · 意外露馅",
+      "scroll_lines": ["宕桑旺波", "雪夜出宫"],
+      "seal": "秘行",
       "character": {
         "role": "ethnic_noble",
         "robe_color": "#234B61",
@@ -144,20 +148,20 @@
         "expression": "calm"
       },
       "lines": [
-        "布达拉宫的高墙，终究锁不住一颗自由的心",
-        "夜幕降临，你换上俗装，{gold:化名宕桑旺波}",
-        "步入八廓街雪夜，为心上人写下道歌",
-        "从东山顶上，升起{gold:白白的月亮}"
+        "高墙锁不住十四岁就动过心的少年",
+        "深夜你脱下袈裟换上俗装，{gold:化名宕桑旺波}翻墙出宫",
+        "可拉萨突降大雪，你回来时偏偏留下了通向宫外的脚印",
+        "巡夜僧人顺着雪痕一路追进八廓街酒馆，秘密{red:彻底败露}"
       ],
       "citation": "《仓央嘉措情歌》",
-      "pause_after": 0.78
+      "pause_after": 0.48
     },
     {
       "type": "dialogue_edict",
       "year": "公元 1702",
       "location": "扎什伦布寺",
       "age": 20,
-      "header": "交还戒律 · 不负如来不负卿",
+      "header": "索性摊牌 · 当面退戒",
       "scroll_lines": ["不负如来", "不负卿"],
       "left_character": {
         "role": "ethnic_scholar",
@@ -197,23 +201,21 @@
         "expression": "determined"
       },
       "lines": [
-        {
-          "text": "公元1702年，二十岁的你赴日喀则拜见班禅大师",
-          "spoken": "公元一七零二年，二十岁的你赴日喀则拜见班禅大师"
-        },
-        "顶着满朝非议，你毅然{red:交还了沙弥戒}",
-        "从此既不愿背弃信仰，也不肯辜负真情",
-        "世间安得双全法，{gold:不负如来不负卿}"
+        "换作旁人早已跪地求饶，二十岁的你却干脆摊了牌",
+        "你奔赴日喀则扎什伦布寺，当着五世班禅的面{red:退还沙弥戒}",
+        "宁可蓄发穿俗装，也不愿在红墙里继续装模作样",
+        "世间安得双全法，{gold:不负如来不负卿}",
+        "满拉萨只当是风流佳话，却不知这正给死敌递出一把{red:杀人的刀}"
       ],
       "citation": "《仓央嘉措道歌》",
-      "pause_after": 0.82
+      "pause_after": 0.52
     },
     {
       "type": "battle_map",
       "year": "公元 1705",
       "location": "拉萨至青海",
       "age": 23,
-      "header": "政变风云 · 押解北上",
+      "header": "借刀杀人 · 假达赖之罪",
       "mountains": [
         [520, 620, 130],
         [860, 560, 155],
@@ -227,30 +229,32 @@
         {"name": "青海湖", "x": 1480, "y": 440, "target": true}
       ],
       "lines": [
+        "对康熙与拉藏汗来说，一个喝酒写情诗的达赖求之不得",
         {
-          "text": "公元1705年，和硕特部拉藏汗在拉萨发动兵变",
-          "spoken": "公元一七零五年，和硕特部拉藏汗在拉萨发动兵变"
+          "text": "公元1705年，拉藏汗起兵斩杀了当年秘不发丧的桑结嘉措",
+          "spoken": "公元一七零五年，拉藏汗起兵斩杀了当年秘不发丧的桑结嘉措"
         },
-        "第巴桑结嘉措被杀，你被{red:废黜并押解北上}",
-        "茫茫风雪路上，二十三岁的你回头望向布达拉宫"
+        "转头向康熙上表告发：这个六世达赖沉迷红尘，{red:根本是假的}",
+        "二十三岁的你被废黜押往北京，连当年迎你入宫的人都护不住你"
       ],
       "citation": "《清圣祖实录》",
-      "pause_after": 0.80
+      "pause_after": 0.48
     },
     {
       "type": "bamboo_slips",
       "year": "公元 1706",
       "location": "北行途中",
       "age": 24,
-      "historian": "绝笔道歌",
+      "historian": "临行预言",
       "slips": ["洁白仙鹤", "借我双翅", "不飞远方", "理塘就回"],
       "lines": [
-        "押解途中，你望见天际掠过一群白鹤",
-        "口占绝笔：洁白的仙鹤啊，{gold:请把双翅借给我}",
-        "不往远处飞去，只到理塘转一圈就回"
+        "押解路过荒原，你抬头望见一群白鹤掠过天际",
+        "随口念出一首道歌：洁白的仙鹤啊，{gold:请把双翅借给我}",
+        "我不往远处飞去，只到理塘转一圈就回",
+        "当时押解官兵谁也没听懂，直到几年后才{gold:倒吸一口凉气}"
       ],
       "citation": "《仓央嘉措道歌》",
-      "pause_after": 0.82
+      "pause_after": 0.50
     },
     {
       "type": "candle_extinguish",
@@ -261,15 +265,15 @@
       "shots": ["wide", "candle", "wide", "epitaph"],
       "lines": [
         {
-          "text": "公元1706年冬，行至青海湖畔，你骤然离世",
-          "spoken": "公元一七零六年冬，行至青海湖畔，你骤然离世"
+          "text": "公元1706年冬天，行至青海湖畔，你离奇没了踪影",
+          "spoken": "公元一七零六年冬天，行至青海湖畔，你离奇没了踪影"
         },
-        "官方记载病逝，民间却传你{gold:遁世远游}",
-        "后来七世达赖果然在理塘寻访而至，应了那首绝笔诗",
-        "二十四年如梦一现，{red:风雪终归苍茫}"
+        "官书只草草记下病逝，民间却传你借风雪金蝉脱壳",
+        "更令人震动的是，几年后七世达赖偏偏真在{gold:理塘}找到",
+        "那句只到理塘就回，竟一字不差成了{gold:预言}"
       ],
       "citation": "《清圣祖实录》",
-      "pause_after": 0.95
+      "pause_after": 0.55
     },
     {
       "type": "hero_finale",
@@ -299,12 +303,12 @@
         "expression": "determined"
       },
       "lines": [
-        "三百年过去，雪域高原的风依然吹过八廓街",
-        "你叫仓央嘉措，半生身不由己，却把真情留给世人",
-        "世间安得双全法，{gold:不负如来不负卿}"
+        "十四岁匆忙步入红墙，二十四岁消失在漫天风雪里",
+        "三百年后，人们还在争论你究竟是客死他乡，还是终于逃出牢笼",
+        "但那个不肯对真心撒谎的少年，早已{gold:赢过了整座布达拉宫}"
       ],
       "citation": "《仓央嘉措情歌》",
-      "pause_after": 1.0
+      "pause_after": 0.45
     }
   ]
 }

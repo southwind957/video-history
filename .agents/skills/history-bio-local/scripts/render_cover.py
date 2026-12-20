@@ -473,7 +473,7 @@ def _render_landscape_cover(story: Dict[str, Any]) -> Image.Image:
     d.rectangle([52, 52, w - 52, h - 52], outline=(188, 146, 78, 60), width=1)
 
     char_spec = select_cover_character(story)
-    local_puppets.draw_character(bg, 510, 1140, 1.92, char_spec, t_sec=1.2, speech_amp=0.0)
+    local_puppets.draw_character(bg, 510, 1175, 1.82, char_spec, t_sec=1.2, speech_amp=0.0)
 
     badge_txt = _extract_badge(story)
     ft_badge = get_font("serif", 28, 600)
@@ -534,15 +534,23 @@ def _render_landscape_cover(story: Dict[str, Any]) -> Image.Image:
     ft_life = get_font("serif", 32, 600)
     d.text((x_left + bar_w + 26, bar_y - 20), f"一生 {lifespan} 年", font=ft_life, fill=(238, 224, 198, 235))
 
-    tagline = _extract_tagline(story)
-    ft_tag, _ = _fit_font(tagline, "serif", 64, 40, max_w, d)
-    tag_y = 602
-    d.text((x_left + 3, tag_y + 4), tagline, font=ft_tag, fill=(14, 9, 6, 220))
-    d.text((x_left, tag_y), tagline, font=ft_tag, fill=(244, 196, 82, 255))
+    k1, k2, used_hook = _extract_hook_pair(story)
+    if k2:
+        ft_k1, _ = _fit_font(k1, "kai", 72, 44, max_w, d)
+        d.text((x_left, 594), k1, font=ft_k1, fill=(246, 196, 82, 255), stroke_width=4, stroke_fill=(20, 8, 4, 255))
+        ft_k2, _ = _fit_font(k2, "kai", 62, 40, max_w, d)
+        d.text((x_left, 684), k2, font=ft_k2, fill=(236, 74, 58, 255), stroke_width=4, stroke_fill=(18, 6, 4, 255))
+        sub_y = 774
+    else:
+        ft_tag, _ = _fit_font(k1, "serif", 64, 40, max_w, d)
+        tag_y = 602
+        d.text((x_left + 3, tag_y + 4), k1, font=ft_tag, fill=(14, 9, 6, 220))
+        d.text((x_left, tag_y), k1, font=ft_tag, fill=(244, 196, 82, 255))
+        sub_y = 718
 
-    subline = _extract_subline(story)
+    subline = _extract_subline(story, used_hook=used_hook, main_kicker=k1)
     ft_sub = get_font("serif", 30, 400)
-    d.text((x_left, 718), subline, font=ft_sub, fill=(196, 184, 162, 225))
+    d.text((x_left, sub_y), subline, font=ft_sub, fill=(196, 184, 162, 225))
 
     wm = "第二人称沉浸史传"
     ft_wm = get_font("serif", 24, 400)

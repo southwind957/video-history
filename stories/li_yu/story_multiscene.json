@@ -1,0 +1,240 @@
+{
+  "title": "李煜：一江春水向东流（逐句同步多幕版）",
+  "hero": "李煜",
+  "lifespan": 42,
+  "tts_voice": "zh-CN-YunjianNeural",
+  "tts_rate": "+0%",
+  "tts_pitch": "-2Hz",
+  "cover": {
+    "ratio": "9:16",
+    "badge": "公元 937 — 978",
+    "eyebrow": "最不想当皇帝的千古词帝",
+    "tagline": "生日当晚被赐毒药",
+    "tagline_sub": "只因唱了一首词",
+    "seal": "词帝",
+    "subline": "一江春水向东流   |   《宋史·南唐李氏世家》",
+    "character": {
+      "role": "emperor",
+      "trim_color": "#D4A143",
+      "cape_color": "#8E221E",
+      "expression": "solemn",
+      "beard": true,
+      "beard_style": "short"
+    }
+  },
+  "hook": {
+    "eyebrow": "最不想当皇帝的千古词帝",
+    "kicker": "生日当晚赐毒",
+    "kicker_sub": "只因唱了一首词",
+    "montage": [5, 2],
+    "tts_rate": "+5%",
+    "pause_after": 0.22,
+    "lines": [
+      "四十二岁生日当晚，皇帝派人送来一碗毒药，{red:只因他在院里唱了一首词}",
+      {
+        "text": "可笑的是，这位亡国之君原本排行老六，{gold:生平最怕的，就是坐上龙椅}",
+        "kicker": "原本排行老六",
+        "kicker_sub": "最怕坐上龙椅"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "candle_portrait",
+      "year": "公元 960",
+      "location": "金陵",
+      "age": 24,
+      "header": "重瞳藏锋 · 避祸求生",
+      "subheader": "六个皇子中的老六",
+      "character": {
+        "role": "scholar",
+        "robe_color": "#DDD5C5",
+        "collar_color": "#334B66",
+        "expression": "calm",
+        "beard": false
+      },
+      "lines": [
+        "那个不敢碰皇位的老六，正是你",
+        "天生右眼重瞳，惹来大哥太子李弘冀处处忌惮",
+        "为了保命，你自号莲峰居士，整日读书抚琴不敢过问朝政",
+        "可谁也没想到，五个哥哥接连早逝，皇位还是砸到了你头上"
+      ],
+      "citation": "《宋史·南唐李氏世家》",
+      "pause_after": 0.45
+    },
+    {
+      "type": "scroll_edict",
+      "year": "公元 961",
+      "location": "金陵皇宫",
+      "age": 25,
+      "header": "接盘残局 · 卑辞事宋",
+      "scroll_lines": ["自去帝号", "俯首称臣"],
+      "seal": "降表",
+      "character": {
+        "role": "emperor",
+        "trim_color": "#D4A143",
+        "cape_color": "#8E221E",
+        "expression": "solemn",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        {
+          "text": "公元961年，二十五岁的你登基，接手的是风雨飘摇的南唐残局",
+          "spoken": "公元九六一年，二十五岁的你登基，接手的是风雨飘摇的南唐残局"
+        },
+        "北方赵匡胤铁骑虎视眈眈，你主动{gold:自去帝号}，改称江南国主",
+        "年年向大宋低头纳贡，连宫里的礼制都一降再降",
+        "你天真地以为，只要把姿态放到尘埃里，就能换来一方偏安"
+      ],
+      "citation": "《续资治通鉴长编》",
+      "pause_after": 0.48
+    },
+    {
+      "type": "dialogue_edict",
+      "year": "公元 974",
+      "location": "汴京与金陵",
+      "age": 38,
+      "header": "卧榻之侧 · 岂容他人",
+      "scroll_lines": ["卧榻之侧", "岂容酣睡"],
+      "left_character": {
+        "role": "emperor",
+        "trim_color": "#E0B14A",
+        "cape_color": "#9E2A24",
+        "expression": "stern",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "right_character": {
+        "role": "emperor",
+        "trim_color": "#C49A48",
+        "cape_color": "#6E1D1A",
+        "expression": "solemn",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        "可乱世之中，弱国哪有什么体面可讲",
+        "你派大臣徐铉赶赴汴京，质问宋廷南唐无罪何以出兵",
+        "赵匡胤按剑冷笑：{red:卧榻之侧，岂容他人鼾睡！}",
+        "一句撕破脸的话，十万大宋铁骑随即压向长江"
+      ],
+      "citation": "《宋史·南唐李氏世家》",
+      "pause_after": 0.50
+    },
+    {
+      "type": "battle_map",
+      "year": "公元 975",
+      "location": "采石至金陵",
+      "age": 39,
+      "header": "大军压境 · 金陵围城",
+      "mountains": [
+        [540, 580, 130],
+        [880, 520, 150],
+        [1180, 620, 130],
+        [1380, 420, 120]
+      ],
+      "waypoints": [
+        {"name": "池州", "x": 420, "y": 620},
+        {"name": "采石矶", "x": 760, "y": 540, "major": true},
+        {"name": "秦淮河", "x": 1120, "y": 580},
+        {"name": "金陵城", "x": 1460, "y": 460, "target": true}
+      ],
+      "lines": [
+        "宋军在采石矶架起浮桥，如入无人之境般跨过天险",
+        "金陵被铁桶般围困整整一年，城内粮断人饥",
+        "精于诗词音律的你，面对刀兵铁血却束手无策",
+        {
+          "text": "公元975年冬，你不忍满城屠戮，肉袒出降，南唐就此覆灭",
+          "spoken": "公元九七五年冬，你不忍满城屠戮，肉袒出降，南唐就此覆灭"
+        }
+      ],
+      "citation": "《宋史·南唐李氏世家》",
+      "pause_after": 0.48
+    },
+    {
+      "type": "scroll_edict",
+      "year": "公元 976",
+      "location": "汴京软禁",
+      "age": 40,
+      "header": "违命侯 · 阶下之囚",
+      "scroll_lines": ["日夕以泪", "洗面而已"],
+      "seal": "囚印",
+      "character": {
+        "role": "scholar",
+        "robe_color": "#9B9388",
+        "collar_color": "#4E463F",
+        "expression": "solemn",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        "你被押解北上汴京，脱去龙袍，沦为屈辱的{red:违命侯}",
+        "旧臣冒死相见，你哽咽着说，如今只剩下{gold:日夕以泪洗面}",
+        "宋太宗即位后，妻子小周后又屡屡被强召入宫",
+        "无处可逃的亡国之痛，被你一字一句，全呕进了词里"
+      ],
+      "citation": "《默记》",
+      "pause_after": 0.48
+    },
+    {
+      "type": "bamboo_slips",
+      "year": "公元 978",
+      "location": "汴京小楼",
+      "age": 42,
+      "historian": "绝命词作",
+      "slips": ["小楼昨夜", "又东风", "一江春水", "向东流"],
+      "lines": [
+        {
+          "text": "公元978年七月初七，是你四十二岁的生辰",
+          "spoken": "公元九七八年七月初七，是你四十二岁的生辰"
+        },
+        "你明知门外布满宋太宗的眼线，却再也不想忍下去了",
+        "在汴京冷清的小楼里，你放声唱起那首新填的《虞美人》",
+        "问君能有几多愁，恰似{gold:一江春水向东流}"
+      ],
+      "citation": "《南唐二主词》",
+      "pause_after": 0.50
+    },
+    {
+      "type": "candle_extinguish",
+      "year": "公元 978",
+      "location": "汴京七夕",
+      "age": 42,
+      "header": "公元 978 年 · 七夕夜",
+      "shots": ["wide", "candle", "wide", "epitaph"],
+      "lines": [
+        "那句故国不堪回首月明中，连夜传进了赵光义的耳朵",
+        "帝王的疑心瞬间炸裂，一碗{red:牵机毒药}立刻送进小楼",
+        "药力发作的那个七夕夜，四十二岁的你惨烈离世",
+        "直到咽下最后一口气，你才终于走出了那座三年的囚笼"
+      ],
+      "citation": "《默记》",
+      "pause_after": 0.55
+    },
+    {
+      "type": "hero_finale",
+      "year": "公元 978",
+      "location": "江南故国",
+      "age": 42,
+      "flags": ["唐", "词"],
+      "motto": ["词中之帝", "一江春水"],
+      "hero_name": "李煜",
+      "character": {
+        "role": "scholar",
+        "robe_color": "#8E2622",
+        "collar_color": "#D4A143",
+        "expression": "determined",
+        "beard": true,
+        "beard_style": "short"
+      },
+      "lines": [
+        "王国维说，后主之词，真是血书",
+        "帝王卷里你是不堪一击的亡国之君，词坛上你却是无可替代的{gold:千古词帝}",
+        "如果当年你只做了江南一介闲人，世间还会不会有那一江春水向东流"
+      ],
+      "citation": "《人间词话》",
+      "pause_after": 0.45
+    }
+  ]
+}
